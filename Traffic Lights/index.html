@@ -31,7 +31,6 @@
             border-radius: 50%;
         }
         
-        /* Default Dim Colors */
         .red{
             background-color: rgb(112, 0, 0);
         }
@@ -42,7 +41,6 @@
             background-color: rgb(0, 101, 0);
         }
 
-        /* Trigger animations when hovering anywhere on the container */
         .container:hover .red {
             animation: red-cycle 3s infinite;
         }
@@ -53,7 +51,6 @@
             animation: green-cycle 3s infinite;
         }
 
-        /* Keyframes for the sequence: Red (0-33%), Yellow (33-66%), Green (66-100%) */
         @keyframes red-cycle {
             0%, 33.33% { background-color: red; }
             34%, 100% { background-color: rgb(112, 0, 0); }
