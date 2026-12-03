@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Light</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+            width: 246px;
+            height: 598px;
+            background-color: rgb(35, 35, 35);
+            border-radius: 10px;
+        }
+        .light{
+            height: 150px;
+            width: 150px;
+            border-radius: 50%;
+        }
+        
+        /* Default Dim Colors */
+        .red{
+            background-color: rgb(112, 0, 0);
+        }
+        .yellow{
+            background-color: rgb(121, 121, 0);
+        }
+        .green{
+            background-color: rgb(0, 101, 0);
+        }
+
+        /* Trigger animations when hovering anywhere on the container */
+        .container:hover .red {
+            animation: red-cycle 3s infinite;
+        }
+        .container:hover .yellow {
+            animation: yellow-cycle 3s infinite;
+        }
+        .container:hover .green {
+            animation: green-cycle 3s infinite;
+        }
+
+        /* Keyframes for the sequence: Red (0-33%), Yellow (33-66%), Green (66-100%) */
+        @keyframes red-cycle {
+            0%, 33.33% { background-color: red; }
+            34%, 100% { background-color: rgb(112, 0, 0); }
+        }
+
+        @keyframes yellow-cycle {
+            0%, 33.32% { background-color: rgb(121, 121, 0); }
+            33.33%, 66.66% { background-color: yellow; }
+            67%, 100% { background-color: rgb(121, 121, 0); }
+        }
+
+        @keyframes green-cycle {
+            0%, 66.65% { background-color: rgb(0, 101, 0); }
+            66.66%, 100% { background-color: rgb(0, 219, 0); }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="red light"></div>
+        <div class="yellow light"></div>
+        <div class="green light"></div>
+    </div>
+</body>
+</html>
